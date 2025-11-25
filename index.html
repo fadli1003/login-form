@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Login</title>
+</head>
+<body>
+    <div class="form-container">
+        <div class="login-form" id="login">
+            <h2>Login</h2>
+            <form action="" method="POST">
+                <!-- @csrf -->
+                <div class="group-input">
+                    <input type="email" name="email" id="email" placeholder="Email" required>                    
+                </div>
+                <div class="group-input">
+                    <input type="password" name="password" id="password" placeholder="Password" required>
+                </div>
+                <div class="ingatKami">
+                    <input type="checkbox" name="ingatSaya" id="ingatSaya"> 
+                    <label for="ingatSaya">Ingat saya</label>
+                </div>
+                <button type="submit" class="btn">Login</button>
+            </form>
+        </div>
+        <div class="login-form hidden" id="daftar">
+            <h2>Daftar</h2>
+            <form action="" method="POST">
+                <!-- @csrf -->
+                <div class="group-input">
+                    <input type="text" name="username" id="username" placeholder="Username" required>                    
+                </div>
+                <div class="group-input">
+                    <input type="email" name="email" id="email" placeholder="Email" required>                    
+                </div>
+                <div class="group-input">
+                    <input type="password" name="password" id="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn">Daftar</button>
+            </form>
+        </div>
+        <div class="toggle toggle-right" id="toggle">
+            <div class="toggle-wrapper" id="wrapper-daftar">
+                <h3 >Selamat datang kembali bro !</h3>  
+                <span>Nikmati fasilitas terbaik dari kami.</span>        
+                <p id="label-daftar">Belum terdaftar?</p>          
+                <button class="btn-toggle" id="login-btn" onclick="tukarForm()">Daftar</button>
+            </div>
+            <div class="toggle-wrapper sembunyi" id="wrapper-login">
+                <h3 >Ayo bergabung dengan kami !</h3> 
+                <span>Bergabung dan nikmati fasilitas terbaik dari kami.</span>           
+                <p id="label-login" class="">Sudah punya akun?</p>            
+                <button class="btn-toggle" id="daftar-btn" onclick="tukarForm()">Login</button>
+            </div>
+        </div>
+    </div>
+    <script src="form.js"></script>
+</body>
+</html>
